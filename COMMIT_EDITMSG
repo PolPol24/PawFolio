@@ -1,0 +1,177 @@
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+#
+# Initial commit
+#
+# Changes to be committed:
+#	new file:   PawFolio-Application-main/.gitignore
+#	new file:   PawFolio-Application-main/.metadata
+#	new file:   PawFolio-Application-main/README.md
+#	new file:   PawFolio-Application-main/analysis_options.yaml
+#	new file:   PawFolio-Application-main/android/.gitignore
+#	new file:   PawFolio-Application-main/android/app/build.gradle.kts
+#	new file:   PawFolio-Application-main/android/app/google-services.json
+#	new file:   PawFolio-Application-main/android/app/src/debug/AndroidManifest.xml
+#	new file:   PawFolio-Application-main/android/app/src/main/AndroidManifest.xml
+#	new file:   PawFolio-Application-main/android/app/src/main/kotlin/com/example/pawfolio/MainActivity.kt
+#	new file:   PawFolio-Application-main/android/app/src/main/res/drawable-v21/launch_background.xml
+#	new file:   PawFolio-Application-main/android/app/src/main/res/drawable/launch_background.xml
+#	new file:   PawFolio-Application-main/android/app/src/main/res/mipmap-hdpi/ic_launcher.png
+#	new file:   PawFolio-Application-main/android/app/src/main/res/mipmap-mdpi/ic_launcher.png
+#	new file:   PawFolio-Application-main/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+#	new file:   PawFolio-Application-main/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png
+#	new file:   PawFolio-Application-main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+#	new file:   PawFolio-Application-main/android/app/src/main/res/values-night/styles.xml
+#	new file:   PawFolio-Application-main/android/app/src/main/res/values/styles.xml
+#	new file:   PawFolio-Application-main/android/app/src/profile/AndroidManifest.xml
+#	new file:   PawFolio-Application-main/android/build.gradle.kts
+#	new file:   PawFolio-Application-main/android/gradle.properties
+#	new file:   PawFolio-Application-main/android/gradle/wrapper/gradle-wrapper.properties
+#	new file:   PawFolio-Application-main/android/settings.gradle.kts
+#	new file:   PawFolio-Application-main/assets/images/logo.png
+#	new file:   PawFolio-Application-main/devtools_options.yaml
+#	new file:   PawFolio-Application-main/firebase.json
+#	new file:   PawFolio-Application-main/ios/.gitignore
+#	new file:   PawFolio-Application-main/ios/Flutter/AppFrameworkInfo.plist
+#	new file:   PawFolio-Application-main/ios/Flutter/Debug.xcconfig
+#	new file:   PawFolio-Application-main/ios/Flutter/Release.xcconfig
+#	new file:   PawFolio-Application-main/ios/Runner.xcodeproj/project.pbxproj
+#	new file:   PawFolio-Application-main/ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+#	new file:   PawFolio-Application-main/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+#	new file:   PawFolio-Application-main/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+#	new file:   PawFolio-Application-main/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+#	new file:   PawFolio-Application-main/ios/Runner.xcworkspace/contents.xcworkspacedata
+#	new file:   PawFolio-Application-main/ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+#	new file:   PawFolio-Application-main/ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+#	new file:   PawFolio-Application-main/ios/Runner/AppDelegate.swift
+#	new file:   PawFolio-Application-main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+#	new file:   PawFolio-Application-main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png
+#	new file:   PawFolio-Application-main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png
+#	new file:   PawFolio-Application-main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png
+#	new file:   PawFolio-Application-main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png
+#	new file:   PawFolio-Application-main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png
+#	new file:   PawFolio-Application-main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png
+#	new file:   PawFolio-Application-main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png
+#	new file:   PawFolio-Application-main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png
+#	new file:   PawFolio-Application-main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png
+#	new file:   PawFolio-Application-main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png
+#	new file:   PawFolio-Application-main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png
+#	new file:   PawFolio-Application-main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png
+#	new file:   PawFolio-Application-main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png
+#	new file:   PawFolio-Application-main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png
+#	new file:   PawFolio-Application-main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png
+#	new file:   PawFolio-Application-main/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json
+#	new file:   PawFolio-Application-main/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png
+#	new file:   PawFolio-Application-main/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png
+#	new file:   PawFolio-Application-main/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png
+#	new file:   PawFolio-Application-main/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md
+#	new file:   PawFolio-Application-main/ios/Runner/Base.lproj/LaunchScreen.storyboard
+#	new file:   PawFolio-Application-main/ios/Runner/Base.lproj/Main.storyboard
+#	new file:   PawFolio-Application-main/ios/Runner/Info.plist
+#	new file:   PawFolio-Application-main/ios/Runner/Runner-Bridging-Header.h
+#	new file:   PawFolio-Application-main/ios/RunnerTests/RunnerTests.swift
+#	new file:   PawFolio-Application-main/lib/firebase_options.dart
+#	new file:   PawFolio-Application-main/lib/main.dart
+#	new file:   PawFolio-Application-main/lib/models/activity_model.dart
+#	new file:   PawFolio-Application-main/lib/models/groomvisit_model.dart
+#	new file:   PawFolio-Application-main/lib/models/medication_model.dart
+#	new file:   PawFolio-Application-main/lib/models/pet_model.dart
+#	new file:   PawFolio-Application-main/lib/models/user_model.dart
+#	new file:   PawFolio-Application-main/lib/models/vaccination_model.dart
+#	new file:   PawFolio-Application-main/lib/models/vetvisit_model.dart
+#	new file:   PawFolio-Application-main/lib/providers/pet_provider.dart
+#	new file:   PawFolio-Application-main/lib/providers/user_provider.dart
+#	new file:   PawFolio-Application-main/lib/services/auth_service.dart
+#	new file:   PawFolio-Application-main/lib/services/pet_services.dart
+#	new file:   PawFolio-Application-main/lib/views/login_screen.dart
+#	new file:   PawFolio-Application-main/lib/views/records_screen.dart
+#	new file:   PawFolio-Application-main/lib/views/signup_screen.dart
+#	new file:   PawFolio-Application-main/lib/views/xaddpet.dart
+#	new file:   PawFolio-Application-main/lib/views/xbuttons.dart
+#	new file:   PawFolio-Application-main/lib/views/xhome.dart
+#	new file:   PawFolio-Application-main/lib/widgets/HOMEPAGE.add_pet_button.dart
+#	new file:   PawFolio-Application-main/lib/widgets/HOMEPAGE.button_nav.dart
+#	new file:   PawFolio-Application-main/lib/widgets/HOMEPAGE.categories_filter.dart
+#	new file:   PawFolio-Application-main/lib/widgets/HOMEPAGE.pet_card.dart
+#	new file:   PawFolio-Application-main/lib/widgets/navButton.dart
+#	new file:   PawFolio-Application-main/lib/widgets/petCard.dart
+#	new file:   PawFolio-Application-main/linux/.gitignore
+#	new file:   PawFolio-Application-main/linux/CMakeLists.txt
+#	new file:   PawFolio-Application-main/linux/flutter/CMakeLists.txt
+#	new file:   PawFolio-Application-main/linux/flutter/generated_plugin_registrant.cc
+#	new file:   PawFolio-Application-main/linux/flutter/generated_plugin_registrant.h
+#	new file:   PawFolio-Application-main/linux/flutter/generated_plugins.cmake
+#	new file:   PawFolio-Application-main/linux/runner/CMakeLists.txt
+#	new file:   PawFolio-Application-main/linux/runner/main.cc
+#	new file:   PawFolio-Application-main/linux/runner/my_application.cc
+#	new file:   PawFolio-Application-main/linux/runner/my_application.h
+#	new file:   PawFolio-Application-main/macos/.gitignore
+#	new file:   PawFolio-Application-main/macos/Flutter/Flutter-Debug.xcconfig
+#	new file:   PawFolio-Application-main/macos/Flutter/Flutter-Release.xcconfig
+#	new file:   PawFolio-Application-main/macos/Flutter/GeneratedPluginRegistrant.swift
+#	new file:   PawFolio-Application-main/macos/Runner.xcodeproj/project.pbxproj
+#	new file:   PawFolio-Application-main/macos/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+#	new file:   PawFolio-Application-main/macos/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+#	new file:   PawFolio-Application-main/macos/Runner.xcworkspace/contents.xcworkspacedata
+#	new file:   PawFolio-Application-main/macos/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+#	new file:   PawFolio-Application-main/macos/Runner/AppDelegate.swift
+#	new file:   PawFolio-Application-main/macos/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+#	new file:   PawFolio-Application-main/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_1024.png
+#	new file:   PawFolio-Application-main/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_128.png
+#	new file:   PawFolio-Application-main/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png
+#	new file:   PawFolio-Application-main/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png
+#	new file:   PawFolio-Application-main/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_32.png
+#	new file:   PawFolio-Application-main/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_512.png
+#	new file:   PawFolio-Application-main/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_64.png
+#	new file:   PawFolio-Application-main/macos/Runner/Base.lproj/MainMenu.xib
+#	new file:   PawFolio-Application-main/macos/Runner/Configs/AppInfo.xcconfig
+#	new file:   PawFolio-Application-main/macos/Runner/Configs/Debug.xcconfig
+#	new file:   PawFolio-Application-main/macos/Runner/Configs/Release.xcconfig
+#	new file:   PawFolio-Application-main/macos/Runner/Configs/Warnings.xcconfig
+#	new file:   PawFolio-Application-main/macos/Runner/DebugProfile.entitlements
+#	new file:   PawFolio-Application-main/macos/Runner/Info.plist
+#	new file:   PawFolio-Application-main/macos/Runner/MainFlutterWindow.swift
+#	new file:   PawFolio-Application-main/macos/Runner/Release.entitlements
+#	new file:   PawFolio-Application-main/macos/RunnerTests/RunnerTests.swift
+#	new file:   PawFolio-Application-main/pubspec.lock
+#	new file:   PawFolio-Application-main/pubspec.yaml
+#	new file:   PawFolio-Application-main/test/widget_test.dart
+#	new file:   PawFolio-Application-main/web/favicon.png
+#	new file:   PawFolio-Application-main/web/icons/Icon-192.png
+#	new file:   PawFolio-Application-main/web/icons/Icon-512.png
+#	new file:   PawFolio-Application-main/web/icons/Icon-maskable-192.png
+#	new file:   PawFolio-Application-main/web/icons/Icon-maskable-512.png
+#	new file:   PawFolio-Application-main/web/index.html
+#	new file:   PawFolio-Application-main/web/manifest.json
+#	new file:   PawFolio-Application-main/windows/.gitignore
+#	new file:   PawFolio-Application-main/windows/CMakeLists.txt
+#	new file:   PawFolio-Application-main/windows/flutter/CMakeLists.txt
+#	new file:   PawFolio-Application-main/windows/flutter/generated_plugin_registrant.cc
+#	new file:   PawFolio-Application-main/windows/flutter/generated_plugin_registrant.h
+#	new file:   PawFolio-Application-main/windows/flutter/generated_plugins.cmake
+#	new file:   PawFolio-Application-main/windows/runner/CMakeLists.txt
+#	new file:   PawFolio-Application-main/windows/runner/Runner.rc
+#	new file:   PawFolio-Application-main/windows/runner/flutter_window.cpp
+#	new file:   PawFolio-Application-main/windows/runner/flutter_window.h
+#	new file:   PawFolio-Application-main/windows/runner/main.cpp
+#	new file:   PawFolio-Application-main/windows/runner/resource.h
+#	new file:   PawFolio-Application-main/windows/runner/resources/app_icon.ico
+#	new file:   PawFolio-Application-main/windows/runner/runner.exe.manifest
+#	new file:   PawFolio-Application-main/windows/runner/utils.cpp
+#	new file:   PawFolio-Application-main/windows/runner/utils.h
+#	new file:   PawFolio-Application-main/windows/runner/win32_window.cpp
+#	new file:   PawFolio-Application-main/windows/runner/win32_window.h
+#
+# Changes not staged for commit:
+#	modified:   PawFolio-Application-main/lib/views/xaddpet.dart
+#	modified:   PawFolio-Application-main/linux/flutter/generated_plugin_registrant.cc
+#	modified:   PawFolio-Application-main/linux/flutter/generated_plugins.cmake
+#	modified:   PawFolio-Application-main/macos/Flutter/GeneratedPluginRegistrant.swift
+#	modified:   PawFolio-Application-main/pubspec.lock
+#	modified:   PawFolio-Application-main/pubspec.yaml
+#	modified:   PawFolio-Application-main/windows/flutter/generated_plugin_registrant.cc
+#	modified:   PawFolio-Application-main/windows/flutter/generated_plugins.cmake
+#
